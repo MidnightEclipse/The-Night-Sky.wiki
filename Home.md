@@ -7,6 +7,7 @@
 [Click Here!](https://github.com/MidnightEclipse/The-Night-Sky/wiki/Help)
 
 ## > Contact the Eclipse Team for issues and complaints?
+[Click Here!](https://github.com/MidnightEclipse/The-Night-Sky/wiki/Contact)
 
 
 ## > Recover Lost Game
