@@ -1,5 +1,5 @@
 # **Welcome To The Night Sky Wiki**
-
+Hello! For more info go to our official wiki at [Official Night Sky Wiki](the.night.sky.wikia.com)
 ## > Do you need help saving the game?
 [Click Here!](https://github.com/MidnightEclipse/The-Night-Sky/wiki/Help)
 
