@@ -1,1 +1,1 @@
-Check our [official wiki](the-night-sky.wikia.com/The_Night_Sky_Wiki)
+Check our [official wiki](https://the-night-sky.wikia.com/wiki/The_Night_Sky_Wiki)
